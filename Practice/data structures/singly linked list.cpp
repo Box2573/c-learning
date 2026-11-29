@@ -15,16 +15,17 @@ class TasksList
 {
     /*
         TODO
-        addTask()在尾端新增任務 [o]
-        displayTasks()顯示所有任務[o]
-        findTask()根據 ID 搜尋任務[o]
-        completeTask(id)更改指定任務的completed[o]
-        insertTaskAfter(id)在指定任務後面插入新任務[]
-        deleteTask(id)刪除指定任務[]
+        addTask()在尾端新增任務 [x]
+        displayTasks()顯示所有任務[x]
+        findTask()根據 ID 搜尋任務[x]
+        completeTask(id)更改指定任務的completed[x]
+        insertTaskAfter(id)在指定任務後面插入新任務[x]
+        deleteTask(id)刪除指定任務[x]
     */
     private:
         Tasks *head = new Tasks{0, "This is head", false, nullptr};//我想保留一個head永遠的head
         Tasks *tail;//用來在尾端新增節點    
+        int nextId = 0;
 
     public:
         TasksList()
@@ -33,23 +34,20 @@ class TasksList
         }
         ~TasksList()
         {
-            //delete pointers
-            delete head;
-
             Tasks *next = head -> next;
             while (next != nullptr)
             {
-                Tasks *temp = next;
-                next = next -> next;
-                delete temp;     
+                Tasks *temp = next -> next;
+                delete next;     
+                next = temp;
             }
-
+            delete head;
         }
 
         void addTasks(std::string titleNam)
         {
             //新增任務, id採自動增加
-            tail -> next = new Tasks{tail -> id + 1, titleNam, false, nullptr};
+            tail -> next = new Tasks{nextId++, titleNam, false, nullptr};
             //把當前任務變成新增的那個
             tail = tail->next;
         }
@@ -126,10 +124,49 @@ class TasksList
                 if(next -> id == id)
                 {
                     Tasks *temp = next;
-                    next -> next = new Tasks{next->id + 1, titleNam, false, temp -> next};
+                    next -> next = new Tasks{nextId++, titleNam, false, temp -> next};
+                     //處理要插入的地方剛好是尾端，要更新tail
+                    if(next == tail)
+                    {
+                        tail = next -> next;
+                    }
+                    return;
                 }
                 else
                 {
+                    next = next -> next;
+                }
+            }
+
+            std::cout << "該任務不存在\n";
+        }
+
+        void deletetask(int id)
+        {
+            Tasks *next = head -> next;
+            Tasks *previous = head;
+
+            while (next != nullptr)
+            {
+                if(next -> id == id)
+                {
+                    previous -> next = next -> next;
+                     //處理要插入的地方剛好是尾端，要更新tail
+                    if(next == tail)
+                    {
+                        tail = previous;
+                    }
+
+                    std::cout << std::format
+                    (
+                        "已刪除{}", next -> title
+                    );
+                    delete next;
+                    return;
+                }
+                else
+                {
+                    previous = next;
                     next = next -> next;
                 }
             }
@@ -192,9 +229,24 @@ int main()
                 break;
             }
             case 4: //insert
+            {
+                int id;
+                std::cout << "輸入任務id: ";
+                std::cin >> id;
+                std::string titleNam;
+                std::cout << "輸入任務名稱: ";
+                std::cin >> titleNam;
+                tasksList.insertTaskAfter(id, titleNam);
                 break;
+            }
             case 5: //delete
+            {
+                int id;
+                std::cout << "輸入任務id: ";
+                std::cin >> id;
+                tasksList.deletetask(id);
                 break;
+            }
             case 6://end
                 return 0;
         }
