@@ -230,3 +230,11 @@ int main()
 | Empty   | O(1)        | O(1)                              |
 | Full    | O(1)        | 不用                                |
 | GetSize | O(1)        | O(1)                              |
+## c++本身的stack
+- c++本身有提供stack但
+	- 他不是一個實際儲存資料的容器
+	- 比較像是提供一個使用者介面並提供我們實作過的pop等方法，stack就是一種adapter(把底層的實作包裝成pop等方法提供給使用者例如雖然操作用push但實際上他是使用容器內的.pushback方法)，類似[[adapter pattern]]
+	- 他也有用模板因此在使用時才可以指定型態，甚至是容器類型
+		- 容器要符合[[SequenceContainer]]規範並且要同時滿足stack這個adapter要求的規範
+			- 預設容器是deque
+- [ ] 未來可能可以自己做一個容器讓stack可以用

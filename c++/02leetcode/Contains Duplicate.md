@@ -129,7 +129,7 @@ int main()
 ### 可以優化嗎？
 
 可以利用什麼資訊？
-- 可以用[[unordered_set]]因為他裡面不會存放重複的值，因此可以一邊把vector的值插入unodered_set，並在插入前先檢查該值是否已經存在該set有則回傳true
+- 可以用[[unordered_set]]因為set裡面不會存放重複的值，還有我只需要知道有沒有重複就好不需要排序因此用unordered，因此可以一邊把vector的值插入unodered_set，並在插入前先檢查該值是否已經存在該set有則回傳true
 ```c++
 #include <iostream>
 #include <vector>
