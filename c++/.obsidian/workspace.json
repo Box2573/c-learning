@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02leetcode/Validate Stack Sequences.md",
+                "file": "02leetcode/Evaluate Reverse Polish Notation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Validate Stack Sequences"
+              "title": "Evaluate Reverse Polish Notation"
             }
           }
         ]
@@ -204,6 +204,7 @@
   "active": "fe30cbffe87e91a1",
   "lastOpenFiles": [
     "02leetcode/Validate Stack Sequences.md",
+    "02leetcode/Evaluate Reverse Polish Notation.md",
     "未命名.canvas",
     "02leetcode/Two Sum.md",
     "01Knowledge/Data Structures & Algorithms/雜湊表Hash table.md",
