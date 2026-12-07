@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02leetcode/Evaluate Reverse Polish Notation.md",
+                "file": "02leetcode/Mini Stack.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Evaluate Reverse Polish Notation"
+              "title": "Mini Stack"
             }
           }
         ]
@@ -203,17 +203,18 @@
   },
   "active": "fe30cbffe87e91a1",
   "lastOpenFiles": [
-    "02leetcode/Validate Stack Sequences.md",
     "02leetcode/Evaluate Reverse Polish Notation.md",
+    "02leetcode/Mini Stack.md",
+    "00 Home/可用的語法.md",
+    "00 Home/Templates/leetcode template.md",
+    "02leetcode/Validate Stack Sequences.md",
     "未命名.canvas",
     "02leetcode/Two Sum.md",
     "01Knowledge/Data Structures & Algorithms/雜湊表Hash table.md",
     "02leetcode/Valid Parentheses.md",
     "02leetcode/Contains Duplicate.md",
     "01Knowledge/Data Structures & Algorithms/unordered_set.md",
-    "00 Home/可用的語法.md",
     "01Knowledge/C++ Concepts/容器的比較.md",
-    "00 Home/Templates/leetcode template.md",
     "Attachments/Pasted image 20261205165328.png",
     "README.md",
     "01Knowledge/Data Structures & Algorithms/Stack.md",
@@ -233,7 +234,6 @@
     "01Knowledge/Build Tools/vscode更改 c++版本.md",
     "01Knowledge/C++ Concepts/cin例外處理.md",
     "01Knowledge/C++ Concepts/cout 與 format.md",
-    "01Knowledge/Build Tools/CMake.md",
     "01Knowledge/C++ Concepts/資料結構",
     "Attachments/Pasted image 20261114201341.png",
     "project/2d game/build/CMakeFiles/Progress/1",
