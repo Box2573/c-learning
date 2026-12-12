@@ -237,4 +237,14 @@ int main()
 	- 他也有用模板因此在使用時才可以指定型態，甚至是容器類型
 		- 容器要符合[[SequenceContainer]]規範並且要同時滿足stack這個adapter要求的規範
 			- 預設容器是deque
-- [ ] 未來可能可以自己做一個容器讓stack可以用
+
+## 可以練習的題目
+- [ ] Decode String #todo/optional 
+- [ ] Asteroid Collision #todo/optional 
+- [ ] Fibonacci Number #todo/optional 
+- [ ] Word Search #todo/optional 
+- [ ] Generate Parentheses #todo/optional 
+- [ ] N-Queens #todo/optional 
+
+## 之後可以做
+- [ ] 未來可能可以自己做一個容器讓stack可以用 #todo/idea
